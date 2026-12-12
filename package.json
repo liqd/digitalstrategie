@@ -6,7 +6,7 @@
     "url": "https://github.com/liqd/digitalstrategie.git"
   },
   "devDependencies": {
-    "@babel/core": "7.29.17",
+    "@babel/core": "7.29.19",
     "@babel/preset-env": "7.29.17",
     "@eslint/js": "9.39.5",
     "autoprefixer": "10.7.1",
